@@ -10,9 +10,9 @@ There are 3 main pieces to the use of Dagger 2:
 
 The instantiation process looks like this:
 
-Android (starts app) 
-  -> EatOutLogApplication (builds with context) 
-    -> ApplicationComponent / ApplicationModule (passes context and builds) 
-      -> RepositoryComponent / RepositoryModule (returns database access objects) 
-    -> ApplicationComponent (injects Dagger @Inject items to views) 
--> App is shown on phone! 
+Android (starts app)   
+  -> EatOutLogApplication (builds with context)   
+    -> ApplicationComponent / ApplicationModule (passes context and builds)   
+      -> RepositoryComponent / RepositoryModule (returns database access objects)   
+    -> ApplicationComponent (injects Dagger @Inject items to views)   
+-> App is shown on phone!   
